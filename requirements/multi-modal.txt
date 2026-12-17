@@ -5,7 +5,7 @@ diffusers>=0.25.0
 # 0.12.1 has issue of No such file or directory: 'fairseq/version.txt'
 # 0.12.2 not support py311
 #fairseq==0.12.2
-fairseq-fixed==0.12.3.1
+#fairseq-fixed==0.12.3.1
 ftfy>=6.0.3
 librosa==0.10.1
 opencv-python
@@ -24,7 +24,7 @@ safetensors
 soundfile
 taming-transformers-rom1504
 timm
-tokenizers
+tokenizers 
 torchvision
 transformers>=4.27.1
 # triton==2.0.0.dev20221120

@@ -19,7 +19,6 @@ for module_index in list(modules.keys()):
         modules[(MODELS.name.upper(), module_index[1],
                  module_index[2])] = modules[module_index]
 
-
 def build_model(cfg: ConfigDict,
                 task_name: str = None,
                 default_args: dict = None):

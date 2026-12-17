@@ -25,6 +25,7 @@ wheels/
 *.egg
 /package
 /temp
+/tmp_dir
 MANIFEST
 
 # PyInstaller

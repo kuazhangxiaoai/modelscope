@@ -26,6 +26,7 @@ wheels/
 /package
 /temp
 /tmp_dir
+/data/GeoGLUE
 MANIFEST
 
 # PyInstaller
